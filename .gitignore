@@ -1,0 +1,11 @@
+yerel/
+__pycache__/
+*.zip
+*.gz
+*.pdf
+*.html
+.env
+.venv/
+.streamlit/secrets.toml
+fiyat_kontrol/
+*.log

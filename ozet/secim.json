@@ -1,0 +1,51 @@
+{
+  "secimler": {
+    "Apriori": {
+      "donem": "Kasım-Ocak",
+      "yontem": "Apriori",
+      "destek_yuzde": 0.05,
+      "guven_yuzde": 10,
+      "alt": 49,
+      "urun": 474,
+      "kapsam_yuzde": 1.29583,
+      "uc_aday": 169,
+      "yonlu_aday": 1205,
+      "sorgu": 117109,
+      "yanit": 23557,
+      "isabet": 9034,
+      "yanit_yuzde": 20.11545,
+      "hit3_yuzde": 7.71418,
+      "yanitli_hit3_yuzde": 38.34954
+    },
+    "Kullanıcı": {
+      "donem": "Kasım-Ocak",
+      "yontem": "Kullanıcı",
+      "destek_yuzde": null,
+      "guven_yuzde": null,
+      "alt": 5,
+      "urun": 10155,
+      "kapsam_yuzde": 27.76183,
+      "uc_aday": 7049,
+      "yonlu_aday": 329516,
+      "sorgu": 117109,
+      "yanit": 90480,
+      "isabet": 26971,
+      "yanit_yuzde": 77.26135,
+      "hit3_yuzde": 23.03068,
+      "yanitli_hit3_yuzde": 29.8088
+    }
+  },
+  "ortusme": {
+    "ikisi": 474,
+    "yalniz_sol": 0,
+    "yalniz_sag": 9681,
+    "ayni_ilk": 286,
+    "ayni_liste": 26,
+    "ort_jaccard": 0.425738,
+    "hicbiri": 26424
+  },
+  "toplam": 36579,
+  "kullanici_urun": 758888,
+  "az_alici": 15058,
+  "testte_yeni_sorgu": 4483
+}
